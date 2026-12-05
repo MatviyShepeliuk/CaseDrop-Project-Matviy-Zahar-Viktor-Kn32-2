@@ -1,0 +1,15 @@
+{
+  "name": "cs2-case-drop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CS2 CASE DROP — симулятор кейсів Counter-Strike 2 (React + Node.js/Express)",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client --include=dev",
+    "build": "npm run install:all && npm run build --prefix client",
+    "start": "node server/src/index.js",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "catalog": "npm run catalog --prefix server"
+  },
+  "engines": { "node": ">=18" }
+}
